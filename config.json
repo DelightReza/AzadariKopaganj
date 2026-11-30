@@ -5,7 +5,7 @@
   "channel_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA",
   "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyCIC43pbujKarf1irIjtrA",
   "live_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA/live",
-  "last_updated": "2026-11-30T15:44:13Z",
+  "last_updated": "2026-11-30T20:53:30Z",
   "endpoints": {
     "live": "assets/livenow.json",
     "videos_month_template": "assets/{yyyy}/{mm}/videos.json",
@@ -196,7 +196,7 @@
     "assets/2018/09/post.json"
   ],
   "latest_video_id": "IP_yBA5bOFk",
-  "latest_video_title": "Jashn e Kausar | Wiladat Bibi Fatima Zahra sa | 19 Jamadussani Kopaganj, Mau",
+  "latest_video_title": "Live Jashn e Kausar | Wiladat Bibi Fatima Zahra sa | 19 Jamadussani 1448H/2026 | Kopaganj, Mau",
   "popular_video_ids": [
     "XeTU7F7JCBs",
     "3lP3EZr7MPs",
@@ -215,7 +215,7 @@
     "P72pYvRdN2A",
     "foA2ZkGkIo4"
   ],
-  "is_live": true,
+  "is_live": false,
   "available_months": [
     {
       "month_year": "November 2026",

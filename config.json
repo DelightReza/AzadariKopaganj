@@ -5,13 +5,14 @@
   "channel_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA",
   "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyCIC43pbujKarf1irIjtrA",
   "live_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA/live",
-  "last_updated": "2026-11-30T20:53:30Z",
+  "last_updated": "2026-12-01T14:41:52Z",
   "endpoints": {
     "live": "assets/livenow.json",
     "videos_month_template": "assets/{yyyy}/{mm}/videos.json",
     "post_month_template": "assets/{yyyy}/{mm}/post.json"
   },
   "video_json_files": [
+    "assets/2026/12/videos.json",
     "assets/2026/11/videos.json",
     "assets/2026/10/videos.json",
     "assets/2026/09/videos.json",
@@ -104,6 +105,7 @@
     "assets/2018/09/videos.json"
   ],
   "post_json_files": [
+    "assets/2026/12/post.json",
     "assets/2026/11/post.json",
     "assets/2026/10/post.json",
     "assets/2026/09/post.json",
@@ -218,10 +220,18 @@
   "is_live": false,
   "available_months": [
     {
+      "month_year": "December 2026",
+      "yyyy": "2026",
+      "mm": "12",
+      "video_count": 1,
+      "videos_path": "assets/2026/12/videos.json",
+      "post_path": "assets/2026/12/post.json"
+    },
+    {
       "month_year": "November 2026",
       "yyyy": "2026",
       "mm": "11",
-      "video_count": 7,
+      "video_count": 6,
       "videos_path": "assets/2026/11/videos.json",
       "post_path": "assets/2026/11/post.json"
     },

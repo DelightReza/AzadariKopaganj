@@ -5,7 +5,7 @@
   "channel_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA",
   "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyCIC43pbujKarf1irIjtrA",
   "live_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA/live",
-  "last_updated": "2026-12-01T15:24:11Z",
+  "last_updated": "2026-12-02T04:37:58Z",
   "endpoints": {
     "live": "assets/livenow.json",
     "videos_month_template": "assets/{yyyy}/{mm}/videos.json",
@@ -197,8 +197,8 @@
     "assets/2018/10/post.json",
     "assets/2018/09/post.json"
   ],
-  "latest_video_id": "IP_yBA5bOFk",
-  "latest_video_title": "Live Jashn e Kausar | Wiladat Bibi Fatima Zahra sa | 19 Jamadussani 1448H/2026 | Kopaganj, Mau",
+  "latest_video_id": "7a8QoJ6DjzU",
+  "latest_video_title": "Live Jashne Milade Zahra sa | 20 Jamadussani 1448H/2026 | Madrasa Jafariya, Kopaganj, Mau",
   "popular_video_ids": [
     "XeTU7F7JCBs",
     "3lP3EZr7MPs",
@@ -223,7 +223,7 @@
       "month_year": "December 2026",
       "yyyy": "2026",
       "mm": "12",
-      "video_count": 1,
+      "video_count": 2,
       "videos_path": "assets/2026/12/videos.json",
       "post_path": "assets/2026/12/post.json"
     },

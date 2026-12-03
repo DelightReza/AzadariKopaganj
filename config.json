@@ -5,7 +5,7 @@
   "channel_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA",
   "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyCIC43pbujKarf1irIjtrA",
   "live_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA/live",
-  "last_updated": "2026-12-02T13:37:17Z",
+  "last_updated": "2026-12-03T17:54:38Z",
   "endpoints": {
     "live": "assets/livenow.json",
     "videos_month_template": "assets/{yyyy}/{mm}/videos.json",
@@ -208,8 +208,8 @@
     "ZJYze0oLpBw",
     "tJXLd2dQ4DQ",
     "buyTtoZVv-0",
-    "YCnZP16KhaU",
     "Cbf1tDYWDbA",
+    "YCnZP16KhaU",
     "hmpv4JZsBmI",
     "mdnGyvd_iW0",
     "lYhkbpQSfcA",
@@ -223,7 +223,7 @@
       "month_year": "December 2026",
       "yyyy": "2026",
       "mm": "12",
-      "video_count": 3,
+      "video_count": 4,
       "videos_path": "assets/2026/12/videos.json",
       "post_path": "assets/2026/12/post.json"
     },
@@ -231,7 +231,7 @@
       "month_year": "November 2026",
       "yyyy": "2026",
       "mm": "11",
-      "video_count": 7,
+      "video_count": 6,
       "videos_path": "assets/2026/11/videos.json",
       "post_path": "assets/2026/11/post.json"
     },

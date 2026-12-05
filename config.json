@@ -5,7 +5,7 @@
   "channel_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA",
   "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyCIC43pbujKarf1irIjtrA",
   "live_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA/live",
-  "last_updated": "2026-12-04T20:24:50Z",
+  "last_updated": "2026-12-05T06:24:07Z",
   "endpoints": {
     "live": "assets/livenow.json",
     "videos_month_template": "assets/{yyyy}/{mm}/videos.json",
@@ -197,8 +197,8 @@
     "assets/2018/10/post.json",
     "assets/2018/09/post.json"
   ],
-  "latest_video_id": "pfvwhG8W1Go",
-  "latest_video_title": "Live Majlise Tarheem | Khitabat Maulana Hasan Akhtar Najafi sb | Kopaganj, Mau",
+  "latest_video_id": "x9qKEUghXaw",
+  "latest_video_title": "Majlis e Aza | Khitabat Maulana Muhammad Taqi sb | Kopaganj, Mau",
   "popular_video_ids": [
     "XeTU7F7JCBs",
     "3lP3EZr7MPs",

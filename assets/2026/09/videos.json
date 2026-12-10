@@ -5,7 +5,8 @@
     "youtube_id": "zsIt7AMVwJY",
     "published": "2026-09-30T07:52:21Z",
     "thumbnail": "https://img.youtube.com/vi/zsIt7AMVwJY/hqdefault.jpg",
-    "views": 2100
+    "views": 2100,
+    "is_stream": true
   },
   {
     "id": "SybRO94M7ms",
@@ -21,7 +22,7 @@
     "youtube_id": "hCIIOn6ez5g",
     "published": "2026-09-13T11:05:20Z",
     "thumbnail": "https://img.youtube.com/vi/hCIIOn6ez5g/hqdefault.jpg",
-    "views": 345,
+    "views": 346,
     "is_short": true
   },
   {

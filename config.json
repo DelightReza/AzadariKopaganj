@@ -5,7 +5,7 @@
   "channel_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA",
   "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyCIC43pbujKarf1irIjtrA",
   "live_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA/live",
-  "last_updated": "2026-12-17T20:20:27Z",
+  "last_updated": "2026-12-18T04:14:06Z",
   "endpoints": {
     "live": "assets/livenow.json",
     "videos_month_template": "assets/{yyyy}/{mm}/videos.json",
@@ -197,8 +197,8 @@
     "assets/2018/10/post.json",
     "assets/2018/09/post.json"
   ],
-  "latest_video_id": "4NN595UJbC4",
-  "latest_video_title": "13 Rajab | Qaseeda | Ban Ke Rahmat Do Jahan Ki | بن کے رحمت دو جہاں کی | Manqbat #13rajab #imamali",
+  "latest_video_id": "PMk4wyEftJ8",
+  "latest_video_title": "Majlis e Barsi | Marhoom Dr Rizwan Abbas Karbali | Khitabat Maulana Dr Askari Abid sb | Kopaganj Mau",
   "popular_video_ids": [
     "XeTU7F7JCBs",
     "3lP3EZr7MPs",

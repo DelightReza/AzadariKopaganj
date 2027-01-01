@@ -5,13 +5,14 @@
   "channel_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA",
   "rss_url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCyCIC43pbujKarf1irIjtrA",
   "live_url": "https://www.youtube.com/channel/UCyCIC43pbujKarf1irIjtrA/live",
-  "last_updated": "2027-01-01T01:13:39Z",
+  "last_updated": "2027-01-01T12:14:08Z",
   "endpoints": {
     "live": "assets/livenow.json",
     "videos_month_template": "assets/{yyyy}/{mm}/videos.json",
     "post_month_template": "assets/{yyyy}/{mm}/post.json"
   },
   "video_json_files": [
+    "assets/2027/01/videos.json",
     "assets/2026/12/videos.json",
     "assets/2026/11/videos.json",
     "assets/2026/10/videos.json",
@@ -105,6 +106,7 @@
     "assets/2018/09/videos.json"
   ],
   "post_json_files": [
+    "assets/2027/01/post.json",
     "assets/2026/12/post.json",
     "assets/2026/11/post.json",
     "assets/2026/10/post.json",
@@ -197,8 +199,8 @@
     "assets/2018/10/post.json",
     "assets/2018/09/post.json"
   ],
-  "latest_video_id": "-Exqbzp-uKU",
-  "latest_video_title": "LIVE Jashne Maulood e Kaaba | 12 Rajab 1448H/2026 | Kopaganj Mau",
+  "latest_video_id": "fdOdXmDjZ00",
+  "latest_video_title": "Saqi e Kausar a.s. ka Naam | Janab Master Jafar sb | Jashne Maulood e Kaaba | 13 Rajab Kopaganj 2026",
   "popular_video_ids": [
     "XeTU7F7JCBs",
     "3lP3EZr7MPs",
@@ -219,6 +221,14 @@
   ],
   "is_live": false,
   "available_months": [
+    {
+      "month_year": "January 2027",
+      "yyyy": "2027",
+      "mm": "01",
+      "video_count": 2,
+      "videos_path": "assets/2027/01/videos.json",
+      "post_path": "assets/2027/01/post.json"
+    },
     {
       "month_year": "December 2026",
       "yyyy": "2026",
